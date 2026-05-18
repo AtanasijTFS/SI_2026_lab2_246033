@@ -4,13 +4,13 @@
 
 
 
-!\[searchBookByTitleCFG](1.png)
+![searchBookByTitleCFG](1.png)
 
 
 
 
 
-!\[borrowBookCFG](2.png)
+![borrowBookCFG](2.png)
 
 
 
