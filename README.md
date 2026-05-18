@@ -1,8 +1,27 @@
+Атанасиј Трајанов 246033
+
+
+
+
+
+!\[searchBookByTitleCFG](1.png)
+
+
+
+
+
+!\[borrowBookCFG](2.png)
+
+
+
+
+
 ЧЕКОР 3
 searchBookByTitle:
 комплексност 4, имаме 3 if услови и циклуси, па затоа 3+1 = 4
 borrowBook:
 комплексност 5, имаме 4 if услови и циклуси, 4+1 = 5(минимум 5 тест случаи)
+
 
 
 ЧЕКОР 6
@@ -36,13 +55,15 @@ borrowBook:
 Потребни ни се минимум 4 тест случаи
 
 
+
 ЧЕКОР 10
 За borrowBook: if (title.isEmpty() || author.isEmpty()) минимум 3 тест случаи:
 Прв случај: Празен наслов
 Втор случај: Празен автор
 Трет случај: Има и наслов и автор
 
-За searchBookByTitle: if (book.getTitle().equalsIgnoreCase(title) && !book.isBorrowed()), минимум 3 тест случаи
+За searchBookByTitle: if (book.getTitle().equalsIgnoreCase(title) \&\& !book.isBorrowed()), минимум 3 тест случаи
 Прв случај: Точен наслов и слободна кмига
-Втор случај: Точен наслов, ама зафатена книга 
+Втор случај: Точен наслов, ама зафатена книга
 Трет случај: Погрешен наслов
+
